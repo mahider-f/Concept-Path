@@ -1,0 +1,12 @@
+/out/
+/build/
+/target/
+/.idea/
+*.iml
+*.class
+/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log

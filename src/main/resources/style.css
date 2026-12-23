@@ -1,0 +1,60 @@
+.root { -fx-font-family: "System"; -fx-font-size: 13px; -fx-base: #f6f8fc; -fx-background: #f3f5fa; }
+.workspace, .login { -fx-background-color: #f3f5fa; }
+.login { -fx-background-color: linear-gradient(to bottom right, #e7edff, #f5f7fb); }
+.topbar { -fx-background-color: #192b4c; }
+.brand { -fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: white; }
+.identity { -fx-text-fill: #e3eaff; }
+.sidebar { -fx-background-color: white; -fx-border-color: transparent #dfe5ef transparent transparent; }
+.heading { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #1b2942; }
+.subheading { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #203354; }
+.eyebrow { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: #4564ac; }
+.muted { -fx-text-fill: #57667e; }
+.panel { -fx-background-color: white; -fx-border-color: #dce3ee; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 16; }
+.button { -fx-background-color: #e7edfa; -fx-text-fill: #233b70; -fx-padding: 8 13; -fx-background-radius: 6; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #d5e0fb; }
+.primary { -fx-background-color: #3558b6; -fx-text-fill: white; }
+.graph { -fx-background-color: white; }
+.concept-node { -fx-background-color: #e7edfa; -fx-background-radius: 6; -fx-padding: 4; -fx-cursor: hand; -fx-border-color: #8da7e6; -fx-border-radius: 6; -fx-font-weight: bold; }
+.concept-node.mastery-mastered, .map-legend.mastery-mastered { -fx-background-color: #e7f5eb; -fx-border-color: #2b9a57; -fx-text-fill: #175d34; }
+.concept-node.mastery-developing, .map-legend.mastery-developing { -fx-background-color: #fff4d8; -fx-border-color: #d49a18; -fx-text-fill: #76530b; }
+.concept-node.mastery-needs-improvement, .map-legend.mastery-needs-improvement { -fx-background-color: #fde8e7; -fx-border-color: #ce4a43; -fx-text-fill: #852b27; }
+.concept-node.mastery-unassessed, .map-legend.mastery-unassessed { -fx-background-color: #e8f0ff; -fx-border-color: #3977ce; -fx-text-fill: #244b8b; }
+.concept-node.mastery-pending, .map-legend.mastery-pending { -fx-background-color: #eef0f3; -fx-border-color: #8b929d; -fx-text-fill: #4b535e; }
+.map-legend { -fx-background-radius: 6; -fx-border-radius: 6; -fx-border-width: 1; -fx-padding: 5 8; -fx-font-size: 11px; -fx-font-weight: bold; }
+.correct { -fx-text-fill: #166534; }
+.incorrect { -fx-text-fill: #a52b2b; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+
+.primary:hover { -fx-background-color: #244395; }
+.button:focused { -fx-border-color: #3577ce; -fx-border-radius: 6; }
+.sidebar .button { -fx-alignment: center-left; -fx-background-color: white; -fx-font-weight: bold; }
+.sidebar .button:hover, .sidebar .button.active { -fx-background-color: #e6edfc; }
+.next { -fx-background-color: #e3f4f0; -fx-background-radius: 12; -fx-padding: 20; -fx-spacing: 8; }
+.next .eyebrow { -fx-text-fill: #14645c; }
+.next .subheading { -fx-font-size: 22px; -fx-text-fill: #103e40; }
+.next .primary { -fx-background-color: #11695e; }
+.next .primary:hover { -fx-background-color: #085046; }
+.metric { -fx-background-color: white; -fx-background-radius: 8; -fx-padding: 12 16; -fx-spacing: 3; }
+.metric .subheading { -fx-font-size: 21px; }
+.progress-bar { -fx-accent: #14766a; }
+.progress-bar .track { -fx-background-color: #e6ecf4; }
+.progress-bar .bar { -fx-background-color: #14766a; -fx-padding: 4; }
+.progress-bar.weak .bar { -fx-background-color: #b96418; }
+.progress-bar .track, .progress-bar .bar { -fx-background-radius: 6; -fx-background-insets: 0; }
+.topic-title { -fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #193459; }
+.summary { -fx-text-fill: #203354; -fx-font-weight: bold; }
+.answer { -fx-font-size: 14px; -fx-text-fill: #1e334a; -fx-line-spacing: 3; }
+.text-area, .text-field, .combo-box { -fx-background-radius: 6; -fx-padding: 6; }
+
+.login .panel {
+ -fx-padding: 32;
+ -fx-background-radius: 16;
+ -fx-border-radius: 16;
+ -fx-effect: dropshadow(gaussian, rgba(26,47,85,0.10), 28, 0.08, 0, 8);
+}
+.login .text-field { -fx-padding: 11 12; }
+.login .button { -fx-padding: 11 14; -fx-font-weight: bold; }
+.sidebar .button { -fx-padding: 10 13; }
+.sidebar .button.active { -fx-text-fill: #163f94; }
+.titled-pane > .title { -fx-background-color: #e7edfa; -fx-background-radius: 7; -fx-padding: 10 14; }
+.titled-pane > .content { -fx-background-color: white; -fx-border-color: #dce3ee; -fx-padding: 12; }
